@@ -15,16 +15,11 @@ If you were going to create a program for this process, what things would the pr
 
 | No. | Object | Description |
 |:---:|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 |student  |An individual who files for an admission slip. |
+| 2 |admission_slip |An official document a student files to be excused from their school violations. |
+| 3 |registrar_office |The individual who will determine if the student is excused or not. |
+| 4 |subject_teacher |The individual whose class the student missed, tardied, or absent in. |
+| 5 |homeroom_adviser |The individual who will receive the student’s processed admission slip. |
 
 ### Object Evaluation
 
