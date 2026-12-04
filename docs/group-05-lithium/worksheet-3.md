@@ -22,7 +22,7 @@ Your diagram should include:
 #### A. Explain Your Classes
 
 | Relationship | Explanation |
-|---|---|
+|---|---|---|
 |Student — AdmissionSlip (Association)  | Connects a student to the admission slips they submit online so each slip is tied to the filer and their status can be tracked. |
 | SubjectTeacher — AdmissionSlip (Association) | Links affected subject teachers to the admission slip so they can review the missed period, leave notes, and add an e-signature remotely. |
 | Registrar — AdmissionSlip (Association) |  Connects the registrar to acknowledged slips so they can mark the student as excused or unexcused and record the outcome in the registration system.|
