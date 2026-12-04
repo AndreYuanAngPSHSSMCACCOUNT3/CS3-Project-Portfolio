@@ -22,11 +22,18 @@ Your diagram should include:
 #### A. Explain Your Classes
 
 | Class | What does it represent? | Why is it needed? |
-|---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
 
+|---|---|---|
+
+| AdmissionSlip | The digital admission slip record moving through the approval workflow. | Stores incident details, violation type, reason, and current status so the entire filing and review process happens digitally instead of on paper. |
+
+| SubjectTeacher | A teacher whose class period was affected by the student's absence, tardiness, or cut class. | Enables online acknowledgment and e-signatures without requiring the student to track down teachers in person. |
+
+| Registrar | The registrar staff member who reviews acknowledged slips and decides whether the student is excused or unexcused. | Lets the registrar evaluate slips and update statuses digitally while automatically recording data in the registration system. |
+
+| HomeroomAdviser | The adviser assigned to the student's section who receives the finalized slip. | Ensures the registrar's final decision is sent to the adviser and logged in the student's record to complete the workflow. |
+
+| Comment | A note or requirement posted on a specific admission slip by a reviewer. | Captures follow-up instructions or missing document requests in one place without needing face-to-face follow-ups. |
 #### B. Explain Your Relationships
 
 | Relationship | Explanation |
