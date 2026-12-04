@@ -111,27 +111,49 @@ Represents the digital admission slip record moving through the online acknowled
 
 | Attribute | Description |
 |---|---|
-|slipID | |
-| | |
-| | |
-| | |
+|slipID |Unique tracking number for the submitted admission slip. |
+|dateFiled | Date the student submitted the admission slip.|
+|violationType | Type of incident being excused (absence, tardiness, or cut class).|
+| reason|Explanation provided by the student for the absence or tardiness. |
+|status|Current stage of the slip (Pending, Acknowledged, Excused, or Unexcused).|
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|notifyParticipants() | Sends immediate notifications to the next person required in the workflow.|
+|addESignature() | Attaches a reviewer's electronic signature to confirm acknowledgment. |
+|updateStatus() | Changes the slip's status as it moves from teachers to registrar to adviser. |
+|archiveRecord() |Saves the completed admission slip in the registration system for retrieval. |
 
 ---
 
-**Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
+### Class No. 3
 
-**Reminder:** Keep your project simple. Avoid creating unnecessary classes.
+**Class Name:** SubjectTeacher
+
+**Purpose:**  
+Represents a teacher whose class period was affected by the student's absence, tardiness, or cut class.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+|teacherID |Unique identifier assigned to the subject teacher. |
+|fullName | Full name of the subject teacher.|
+|subject | Subject taught during the missed or tardy class period.|
+| eSignature|Stored electronic signature used to acknowledge admission slips.|
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+|acknowledgeSlip() | Confirms the teacher has seen the slip by attaching their e-signature.|
+|addComment() | Leaves a note or requirement request on the student's admission slip. |
+
 
 ---
+
 
 ## Part 5. Identify Class Relationships
 
