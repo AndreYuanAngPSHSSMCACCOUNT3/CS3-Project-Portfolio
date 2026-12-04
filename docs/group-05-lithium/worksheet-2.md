@@ -43,14 +43,13 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
-| 6 | | | |
-| 7 | | | |
-| 8 | | | |
+| 1 |student |requests |admission_slip|
+| 2 |registrar_office|gives  |admission_slip |
+| 3 | student | fills out | admission_slip |
+| 4 |subject_teacher|aknowledges|admission_slip
+| 5 |registrar_office|reviews/approves |admission_slip |
+| 6 | registar_office|updates/notifies | homeroom_adviser|
+| 7 |homeroom_adviser |receives |admission_slip |
 
 ---
 
