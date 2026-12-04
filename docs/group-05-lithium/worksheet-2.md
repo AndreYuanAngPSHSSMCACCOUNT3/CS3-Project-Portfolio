@@ -20,6 +20,7 @@ If you were going to create a program for this process, what things would the pr
 | 3 |registrar_office |The individual who will determine if the student is excused or not. |
 | 4 |subject_teacher |The individual whose class the student missed, tardied, or absent in. |
 | 5 |homeroom_adviser |The individual who will receive the student’s processed admission slip. |
+| 6 |comment | A note, remark, or request for additional requirements left by a teacher or staff member on an admission slip.|
 
 ### Object Evaluation
 
