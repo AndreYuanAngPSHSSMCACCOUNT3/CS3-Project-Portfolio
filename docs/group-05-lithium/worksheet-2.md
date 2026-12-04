@@ -77,61 +77,157 @@ Analyze the attributes and methods of each identified class.
 
 ### Class No. 1
 
-**Class Name:** __________________________________
+**Class Name:** Student
 
 **Purpose:**  
-__________________________________________________
+Represents a student user who files an admission slip online for an absence, tardiness, or cut class and tracks its progress.
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|studentID |Unique identifier assigned to the student. |
+|fullName | Full name of the student filing the admission slip.|
+|gradeLevel |Current grade level of the student. |
+|section | Class section the student belongs to.|
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|fileAdmissionSlip() |Submits a new digital admission slip with incident details and reason. |
+| uploadSupportingDoc()| Attaches supporting files or documents needed for the slip.|
+|viewSlipStatus() | Displays the current approval and acknowledgment status of submitted slips.|
 
 ---
 
 ### Class No. 2
 
-**Class Name:** __________________________________
+**Class Name:** AdmissionSlip
 
 **Purpose:**  
-__________________________________________________
+Represents the digital admission slip record moving through the online acknowledgment and approval workflow.
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|slipID |Unique tracking number for the submitted admission slip. |
+|dateFiled | Date the student submitted the admission slip.|
+|violationType | Type of incident being excused (absence, tardiness, or cut class).|
+| reason|Explanation provided by the student for the absence or tardiness. |
+|status|Current stage of the slip (Pending, Acknowledged, Excused, or Unexcused).|
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|notifyParticipants() | Sends immediate notifications to the next person required in the workflow.|
+|addESignature() | Attaches a reviewer's electronic signature to confirm acknowledgment. |
+|updateStatus() | Changes the slip's status as it moves from teachers to registrar to adviser. |
+|archiveRecord() |Saves the completed admission slip in the registration system for retrieval. |
 
 ---
 
-**Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
+### Class No. 3
 
-**Reminder:** Keep your project simple. Avoid creating unnecessary classes.
+**Class Name:** SubjectTeacher
+
+**Purpose:**  
+Represents a teacher whose class period was affected by the student's absence, tardiness, or cut class.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+|teacherID |Unique identifier assigned to the subject teacher. |
+|fullName | Full name of the subject teacher.|
+|subject | Subject taught during the missed or tardy class period.|
+| eSignature|Stored electronic signature used to acknowledge admission slips.|
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+|acknowledgeSlip() | Confirms the teacher has seen the slip by attaching their e-signature.|
+|addComment() | Leaves a note or requirement request on the student's admission slip. |
+
+
+---
+### Class No. 4
+
+**Class Name:** Registrar
+
+**Purpose:**  
+Represents the registrar staff member who evaluates acknowledged slips and determines if the student is excused or unexcused.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+|registrarID |Unique identifier assigned to the registrar staff member. |
+|fullName | Full name of the registrar handling the slip.|
+|email | Official email address used for system access and notifications.|
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+|reviewSlip() | Opens an acknowledged admission slip along with teacher notes and documents.|
+|markExcused() | Approves the slip as excused and triggers recording and adviser forwarding. |
+|markUnexcused()|Marks the slip as unexcused and triggers recording and adviser forwarding.|
+
+
+---
+### Class No. 5
+
+**Class Name:** HomeroomAdviser
+
+**Purpose:**  
+Represents the adviser assigned to the student's section who receives the finalized slip and updates the student record.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+|adviserID |Unique identifier assigned to the homeroom adviser. |
+|fullName | Full name of the homeroom adviser.|
+|assignedSection | Class section handled by the adviser.|
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+|receiveFinalSlip() | Receives the processed admission slip containing the registrar's decision.|
+|logToStudentRecord() | Writes down the registrar's final decision in the student's record. |
+
+
+---
+### Class No. 6
+
+**Class Name:** Comment
+
+**Purpose:**  
+Represents a note or request for additional requirements posted on a specific admission slip.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+|commentID |Unique identifier for each posted note.|
+|authorName | Name of the teacher or staff member who wrote the comment.|
+|message | Text of the note, feedback, or missing requirement request.|
+|timestamp|Date and time when the comment was posted.|
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+|postComment() | Saves the message to the admission slip and alerts the student.|
+
+
+
+---
 
 ---
 
