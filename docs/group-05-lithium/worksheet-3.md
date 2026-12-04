@@ -40,4 +40,4 @@ Your diagram should include:
 
 #### C. Overall Design Explanation
 
-Explain briefly how your classes work together in your proposed system.
+In Project L.A.S.T., a Student begins the workflow by submitting an online AdmissionSlip, which notifies the affected SubjectTeacher objects to review the details, post any Comment notes, and add their e-signatures. Once all required teachers acknowledge the slip, the system forwards it to the Registrar, who decides whether the student is excused or unexcused and records the outcome before routing the finalized AdmissionSlip to the HomeroomAdviser overseeing that Student's section to log the decision in the student's record.
