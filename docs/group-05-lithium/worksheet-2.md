@@ -76,43 +76,42 @@ Analyze the attributes and methods of each identified class.
 
 ### Class No. 1
 
-**Class Name:** __________________________________
+**Class Name:** Student
 
 **Purpose:**  
-__________________________________________________
+Represents a student user who files an admission slip online for an absence, tardiness, or cut class and tracks its progress.
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|studentID |Unique identifier assigned to the student. |
+|fullName | Full name of the student filing the admission slip.|
+|gradeLevel |Current grade level of the student. |
+|section | Class section the student belongs to.|
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|fileAdmissionSlip() |Submits a new digital admission slip with incident details and reason. |
+| uploadSupportingDoc()| Attaches supporting files or documents needed for the slip.|
+|viewSlipStatus() | Displays the current approval and acknowledgment status of submitted slips.|
 
 ---
 
 ### Class No. 2
 
-**Class Name:** __________________________________
+**Class Name:** AdmissionSlip
 
 **Purpose:**  
-__________________________________________________
+Represents the digital admission slip record moving through the online acknowledgment and approval workflow.
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
+|slipID | |
 | | |
 | | |
 | | |
