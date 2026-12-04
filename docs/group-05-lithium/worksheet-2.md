@@ -153,6 +153,80 @@ Represents a teacher whose class period was affected by the student's absence, t
 
 
 ---
+### Class No. 4
+
+**Class Name:** Registrar
+
+**Purpose:**  
+Represents the registrar staff member who evaluates acknowledged slips and determines if the student is excused or unexcused.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+|registrarID |Unique identifier assigned to the registrar staff member. |
+|fullName | Full name of the registrar handling the slip.|
+|email | Official email address used for system access and notifications.|
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+|reviewSlip() | Opens an acknowledged admission slip along with teacher notes and documents.|
+|markExcused() | Approves the slip as excused and triggers recording and adviser forwarding. |
+|markUnexcused()|Marks the slip as unexcused and triggers recording and adviser forwarding.|
+
+
+---
+### Class No. 5
+
+**Class Name:** HomeroomAdviser
+
+**Purpose:**  
+Represents the adviser assigned to the student's section who receives the finalized slip and updates the student record.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+|adviserID |Unique identifier assigned to the homeroom adviser. |
+|fullName | Full name of the homeroom adviser.|
+|assignedSection | Class section handled by the adviser.|
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+|receiveFinalSlip() | Receives the processed admission slip containing the registrar's decision.|
+|logToStudentRecord() | Writes down the registrar's final decision in the student's record. |
+
+
+---
+### Class No. 6
+
+**Class Name:** Comment
+
+**Purpose:**  
+Represents a note or request for additional requirements posted on a specific admission slip.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+|commentID |Unique identifier for each posted note.|
+|authorName | Name of the teacher or staff member who wrote the comment.|
+|message | Text of the note, feedback, or missing requirement request.|
+|timestamp|Date and time when the comment was posted.|
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+|postComment() | Saves the message to the admission slip and alerts the student.|
+
+
+
+---
 
 
 ## Part 5. Identify Class Relationships
